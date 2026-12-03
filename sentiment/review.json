@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-02T04:51:53.426384+00:00",
-  "review_date": "2026-12-02",
+  "reviewed_at": "2026-12-03T09:19:51.766614+00:00",
+  "review_date": "2026-12-03",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. This review was limited to the supplied eligible new source set and the stated publication window. The Afrobarometer item supplies reported survey findings about party attachment, electoral trust and vote-related attitudes in Nigeria, but the supplied text does not provide enough original methodology detail to support a new poll record under the requested standards. In particular, exact fieldwork dates, sample design, weighting, and geographic scope are not fully evidenced in the supplied extract, so no new poll was added. No state-level classification is authorised, and no separate security-context item was supported by the eligible source extract.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. This review was limited to the supplied eligible evidence from one Afrobarometer news release. The material provides only reported findings about elections and voter expectations, but the supplied excerpt does not include the original survey methodology, fieldwork dates, sample size, selection procedure, weighting, or full geographic coverage details needed to register a new poll record. As a result, no new nationally or zonally eligible poll could be entered from the provided evidence alone. The evidence is sufficient only for a cautious, high-level reading of the published claims, not for adding a validated survey record or any state-level classification.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,35 +14,24 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "e4fd43ca8d6067ab65281551a3fa38c53631a5b187bf2b28739f66c6411bbc29",
-  "evidence_manifest_sha256": "2f01284cf0e3c74b497053a48b29e22c4311bbfc06584bcf307839335d365022",
+  "candidate_sha256": "5dcc5d74dedc3ecc873c121d4252b00eef332992ae73781811302d5351e885c7",
+  "evidence_manifest_sha256": "49ad60f2775ecd4346f838a8944cffe73dae4cb9bed41aec5aaaaa0f740643ac",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-02T04:51:53.426384+00:00",
+    "reviewed_at": "2026-12-03T09:19:51.766614+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "final_url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
+      "final_url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
+      "title": "Nigerians doubt electoral fairness ahead of 2027 polls, expect widespread abuses, latest Afrobarometer survey shows – Afrobarometer",
       "publisher": "Afrobarometer",
-      "published_at": "2026-11-27",
-      "fetched_at": "2026-12-02T04:51:34.686117+00:00",
-      "body_sha256": "d7f965e4b89c14df4c17e34d2f612cafc7b28e10c562d7cdc5528d094c9a0516",
-      "text_sha256": "d00d02d9415a033e1b2159a43d4e9d4196332134b510fa128b33e47c0181f312"
-    },
-    {
-      "id": "s2",
-      "url": "https://www.premiumtimesng.com/news/top-news/915335-2027-polls-84-intend-to-vote-but-only-41-committed-yiaga-survey.html",
-      "final_url": "https://www.premiumtimesng.com/news/top-news/915335-2027-polls-84-intend-to-vote-but-only-41-committed-yiaga-survey.html",
-      "title": "2027 Polls: ‘84% intend to vote, but only 41% committed' - Yiaga survey",
-      "publisher": "Premium Times",
-      "published_at": "2026-10-07",
-      "fetched_at": "2026-12-02T04:51:36.913471+00:00",
-      "body_sha256": "c50d5fca27a8f0656fa931ca706ca48e30098cd305790ffaac4fd8cde0c08fdc",
-      "text_sha256": "7504594d9468a1d3756dce990d5efdcd3e241b8b296fedf3cb58a376bf8403b7"
+      "published_at": "2026-11-11",
+      "fetched_at": "2026-12-03T09:19:30.147099+00:00",
+      "body_sha256": "74c3d3e7dd716c1fc43ce78fc3a16c79e4b6102512e995c67220d0b4fe4900f0",
+      "text_sha256": "38719f5651676fcb86d3589ffa454666391180a152402c57c0817b8029e96cf5"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
