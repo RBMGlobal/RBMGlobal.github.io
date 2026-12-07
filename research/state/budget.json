@@ -3,7 +3,7 @@
   "owner": "RBMGlobal/RBMGlobal.github.io",
   "currency": "USD",
   "monthly_limit_microusd": 10000000,
-  "revision": 442,
+  "revision": 443,
   "entries": [
     {
       "request_id": "40236408779:daily:discovery",
@@ -5386,7 +5386,7 @@
       "kind": "daily",
       "month": "2026-12",
       "created_at": "2026-12-07T20:56:54Z",
-      "status": "reserved",
+      "status": "settled",
       "envelope": {
         "model": "gpt-5.4-mini-2026-03-17",
         "max_output_tokens": 6000,
@@ -5395,7 +5395,15 @@
         "reserved_microusd": 659000,
         "pricing_as_of": "2026-10-25"
       },
-      "request_sha256": "33a800fd18de7fa9f4cfe1aa758b87a2da0fe4911f424ccded2e54d3131fe660"
+      "request_sha256": "33a800fd18de7fa9f4cfe1aa758b87a2da0fe4911f424ccded2e54d3131fe660",
+      "charged_microusd": 47945,
+      "usage": {
+        "input_tokens": 13942,
+        "output_tokens": 1664,
+        "web_actions": 3
+      },
+      "response_id": "resp_080d72fe510553c5016b171d9bd45087d18c005e981709eb84",
+      "settled_at": "2026-12-07T20:57:14Z"
     }
   ]
 }
