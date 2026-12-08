@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-07T20:57:38.815628+00:00",
-  "review_date": "2026-12-07",
+  "reviewed_at": "2026-12-08T19:41:48.318533+00:00",
+  "review_date": "2026-12-08",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. Bounded review of the supplied post-2026-10-23 eligible sources only. The Afrobarometer item reports election-attitudes findings, but the supplied text does not provide enough original methodology detail, sample size, or fieldwork dates to accept it as a new poll record under the requested standard. The two UNHCR items are publication-date and title-level records in the supplied evidence set; the provided text does not include enough attributable substantive security or displacement detail to add a security-context entry. No new accepted record is added here, and earlier evidence is not re-used as new evidence.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. The supplied evidence permits a narrow note that Afrobarometer published a new Nigeria news release on 2026-11-11 about electoral attitudes and expectations of election-related abuses. It does not provide the minimum supported methodological detail needed for a new poll record in this review, including a verified sample size, exact fieldwork dates, or a fully supported geography/method description in the supplied excerpt. The country page confirms Nigeria is part of Afrobarometer’s survey series and lists a broader survey history, but the excerpt does not supply enough new record-level metadata to accept a new eligible poll. No new state-level classification is authorised, and no security-context item is supported from the supplied excerpts.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,46 +14,35 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "8b2671fdf3d8dbd512cbf948720822c9ca01887087c3b839d66ed37ad869359a",
-  "evidence_manifest_sha256": "64fa6044b66c93127d3000605605c3f9de7e2f81987783f001803ba939bf59cc",
+  "candidate_sha256": "2bb66dea7e93e134fff397e0d5349cca77cbc5b39d5b0b948fe992826f4732f1",
+  "evidence_manifest_sha256": "ef885ca2e2c82c3b661b143817a3db07ee6ccf50a0b4b6726c7e24defcabbe35",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-07T20:57:38.815628+00:00",
+    "reviewed_at": "2026-12-08T19:41:48.318533+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "final_url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows",
+      "url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
+      "final_url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
+      "title": "Nigerians doubt electoral fairness ahead of 2027 polls, expect widespread abuses, latest Afrobarometer survey shows – Afrobarometer",
       "publisher": "Afrobarometer",
-      "published_at": "2026-11-27",
-      "fetched_at": "2026-12-07T20:57:17.977264+00:00",
-      "body_sha256": "c6472c5dd64c47f94ce2a34f90dc6ecf6014ff40f92788a15f606f3bf94f93c9",
-      "text_sha256": "d00d02d9415a033e1b2159a43d4e9d4196332134b510fa128b33e47c0181f312"
+      "published_at": "2026-11-11",
+      "fetched_at": "2026-12-08T19:41:29.733632+00:00",
+      "body_sha256": "940c05aee508931e3739fee295ae147ac41598e18bc04f9b3338db41c0ff443e",
+      "text_sha256": "38719f5651676fcb86d3589ffa454666391180a152402c57c0817b8029e96cf5"
     },
     {
       "id": "s2",
-      "url": "https://data.unhcr.org/en/documents/details/125065",
-      "final_url": "https://data.unhcr.org/en/documents/details/125065",
-      "title": "Document - Nigeria Situation - Benin I Niger I Nigeria - October–November 2026",
-      "publisher": "UNHCR",
-      "published_at": "2026-11-25",
-      "fetched_at": "2026-12-07T20:57:18.938561+00:00",
-      "body_sha256": "ddfc41dc48f49c7c2d19714840ddbe74fb352e3b96fdb949ade5f2800fb9f555",
-      "text_sha256": "6479edfcab37da667f7e2b3b5906c9d7ea5a277110c6ecec4b9ebcab02a9f55c"
-    },
-    {
-      "id": "s3",
-      "url": "https://data.unhcr.org/en/documents/details/125062",
-      "final_url": "https://data.unhcr.org/en/documents/details/125062",
-      "title": "Document - UNHCR Nigeria Forcibly Displaced Populations Dashboard - 1 November 2026",
-      "publisher": "UNHCR",
-      "published_at": "2026-11-30",
-      "fetched_at": "2026-12-07T20:57:19.678769+00:00",
-      "body_sha256": "c404683f8d7b5be8e84e60d771697aa8cb8c3e91f61bbee8c2d8191abcc4a340",
-      "text_sha256": "5f9af0cb5087183459496d1b597f79dd1543b7c908afa466bfbcbf7a6e93f6db"
+      "url": "https://www.afrobarometer.org/countries/nigeria/",
+      "final_url": "https://www.afrobarometer.org/countries/nigeria/",
+      "title": "Nigeria – Afrobarometer",
+      "publisher": "Afrobarometer",
+      "published_at": "2026-11-27",
+      "fetched_at": "2026-12-08T19:41:30.427021+00:00",
+      "body_sha256": "a4d660418b2e54932da31444abf9811facf9eb6083ad50a0b00b030ba32a95c9",
+      "text_sha256": "de380d15a8f598563ef3142b1c1e94a57b0a3494bf8bf864556bb82bd51aec6d"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
