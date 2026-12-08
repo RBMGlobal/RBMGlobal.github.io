@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "issue_date": "2026-11-16",
+  "issue_date": "2026-11-23",
   "files": {
-    "attestation.json": {
-      "bytes": 405,
-      "sha256": "dd31b91a7dc85a8e21bdd4f8effeacc71b7ab3f8ad9ab757cf400a46348217a0"
-    },
     "sources.json": {
-      "bytes": 2370,
-      "sha256": "bfca4b78403bcccaa5be3ddcf7bc546b008a84200481efab8983f03fd5eab69e"
-    },
-    "events-release.json": {
-      "bytes": 1324,
-      "sha256": "d1b09f3a543079e63ee3e295a2fee2f60fbed49417cb27e7ba6b97845e0f1711"
+      "bytes": 1510,
+      "sha256": "2d354c2399d0328944c0dfa31867d95ade174396bb387193c2af9da5a69b3e18"
     },
     "lastweek.png": {
-      "bytes": 4061868,
-      "sha256": "068393fb5ce0d610d7c220b52d1ac6dd1408c2cf4504ccd4ddeca85767027111"
+      "bytes": 3933992,
+      "sha256": "688f4cc423e7f97a28eb4d91d0f3ba62e7a0672edf4e922cbbd6569ffd8365d4"
+    },
+    "events-release.json": {
+      "bytes": 1333,
+      "sha256": "4a7a2eca14368c1658c35f52966b34f395135b9edf9963b01579ef404e495337"
     },
     "candidate.json": {
-      "bytes": 4538,
-      "sha256": "48c9c792a0209e3c263c269f523e25cf943db700586c90b0741bed4dc3e5d1cb"
+      "bytes": 4168,
+      "sha256": "260362196f26df866c13d6c82e501a754efe161bb9263c21fca8c15846030273"
+    },
+    "attestation.json": {
+      "bytes": 405,
+      "sha256": "d4341a38a40d2abe5557e066dd9c5daa10d132b286463c8a72df6362d4138875"
     }
   }
 }

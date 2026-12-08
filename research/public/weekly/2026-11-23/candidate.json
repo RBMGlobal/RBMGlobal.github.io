@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-11-23",
+  "previous_issue_date": "2026-11-16",
+  "publication_date": "2026-12-08",
+  "reviewed_at": "2026-12-08T02:58:01.023036+00:00",
+  "reporting_window": {
+    "from": "2026-11-16",
+    "to": "2026-11-22"
+  },
+  "overview": [
+    {
+      "kind": "limitation",
+      "text": "This limited review is not a national incident inventory. Official operational claims and local testimony require different treatment; neither supports a nationwide security trend.",
+      "source_ids": [],
+      "evidence": []
+    }
+  ],
+  "developments": [
+    {
+      "title": "Army reports Katsina operations",
+      "event_window": {
+        "from": "2026-11-18",
+        "to": "2026-11-19"
+      },
+      "event_timing_note": "The reported operations occurred within the reporting window, before article publication.",
+      "paragraphs": [
+        {
+          "kind": "reported",
+          "text": "Channels Television reported the Army's account of operations in Katsina, including motorcycle recoveries. These remain attributed military claims, not independently verified outcomes.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "between November 18 and 19, 2026"
+            },
+            {
+              "source_id": "s1",
+              "quote": "recovering motorcycles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone": "North East",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "The supplied evidence is insufficient to assess civilian protection or humanitarian access across this zone.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "North Central",
+      "paragraphs": [
+        {
+          "kind": "reported",
+          "text": "Premium Times reported that Kambari militias attacked Fulani residents and people sheltering in Borgu communities after an earlier village attack. Its account draws on local sources; casualty totals remain uncertain.",
+          "source_ids": [
+            "s3"
+          ],
+          "evidence": [
+            {
+              "source_id": "s3",
+              "quote": "launched reprisal attacks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zone": "North West",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "The Katsina account above cannot establish conditions across the wider zone.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South East",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "No adequate zone-specific evidence was supplied; incident levels remain unassessed.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South West",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "Supplied material does not support a zone assessment or establish an absence of incidents.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South South",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "Evidence is insufficient for a zone assessment; silence should not be interpreted as stability.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "humanitarian_context": [
+    {
+      "kind": "reported",
+      "text": "Premium Times relayed reporting that residents fled their homes in Niger. The supplied account does not quantify displacement or establish current assistance coverage.",
+      "source_ids": [
+        "s3"
+      ],
+      "evidence": [
+        {
+          "source_id": "s3",
+          "quote": "residents fled their homes"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "kind": "limitation",
+      "text": "No combined casualty total is presented. Repeated media accounts are not treated as independent corroboration.",
+      "source_ids": [],
+      "evidence": []
+    }
+  ]
+}

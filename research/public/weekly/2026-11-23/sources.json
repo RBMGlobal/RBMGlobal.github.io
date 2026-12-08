@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.channelstv.com/2026/11/22/army-intensifies-offensive-in-katsina-kills-terrorists-recovers-motorcycles/",
+      "final_url": "https://www.channelstv.com/2026/11/22/army-intensifies-offensive-in-katsina-kills-terrorists-recovers-motorcycles/",
+      "title": "Army Intensifies Offensive In Katsina, Kills Terrorists, Recovers Motorcycles",
+      "publisher": "Channels Television",
+      "published_at": "2026-11-22",
+      "fetched_at": "2026-12-08T02:57:58.033487+00:00",
+      "http_status": 200,
+      "body_sha256": "ff4ef6e475ef8dd661f64231da580f49db24dfe8d346b8198d7e8afd7994323e",
+      "text_sha256": "435c869f1d417ecbc9b5aa1f3b337bd9fa6a205f5d6208e7424da2f14d616558",
+      "extract_path": "s1.txt"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.premiumtimesng.com/news/headlines/927031-niger-village-attack-sparks-deadly-reprisals.html",
+      "final_url": "https://www.premiumtimesng.com/news/headlines/927031-niger-village-attack-sparks-deadly-reprisals.html",
+      "title": "Niger village attack sparks deadly reprisals",
+      "publisher": "Premium Times",
+      "published_at": "2026-11-21",
+      "fetched_at": "2026-12-08T02:58:01.022408+00:00",
+      "http_status": 200,
+      "body_sha256": "fe0d2e150e8a21ca96ca9d0c149ec4e262579cfeb77b641b17ce9fca6d65b4f6",
+      "text_sha256": "3a548ca79435c129f26ecf5e93a60710fe79aa3eac7872b07fc91315e19bc77c",
+      "extract_path": "s3.txt"
+    }
+  ]
+}
