@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-08T19:41:48.318533+00:00",
-  "review_date": "2026-12-08",
+  "reviewed_at": "2026-12-11T00:32:01.795372+00:00",
+  "review_date": "2026-12-11",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. The supplied evidence permits a narrow note that Afrobarometer published a new Nigeria news release on 2026-11-11 about electoral attitudes and expectations of election-related abuses. It does not provide the minimum supported methodological detail needed for a new poll record in this review, including a verified sample size, exact fieldwork dates, or a fully supported geography/method description in the supplied excerpt. The country page confirms Nigeria is part of Afrobarometer’s survey series and lists a broader survey history, but the excerpt does not supply enough new record-level metadata to accept a new eligible poll. No new state-level classification is authorised, and no security-context item is supported from the supplied excerpts.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. This review was limited to the supplied eligible post-2026-10-27 source set. The Afrobarometer item is a public news release with national-level findings, but the supplied text does not provide enough original methodology detail for a new, fully sourced poll record: sample size, fieldwork dates beyond a general reference period, selection, weighting, and comparable result metadata are not all supported in the excerpt. No approved security source was supplied. Existing verified evidence is unchanged, and no state-level rating proposal is authorised from the provided material.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,35 +14,24 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "2bb66dea7e93e134fff397e0d5349cca77cbc5b39d5b0b948fe992826f4732f1",
-  "evidence_manifest_sha256": "ef885ca2e2c82c3b661b143817a3db07ee6ccf50a0b4b6726c7e24defcabbe35",
+  "candidate_sha256": "90f12eab9ae2badfc8eaffa41c812513fe12920ce4667832e1c15d05d27cce55",
+  "evidence_manifest_sha256": "ca6b69e3d493664c2de4c4541e862ed82c389a9d6264115dada48c3922c6a76c",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-08T19:41:48.318533+00:00",
+    "reviewed_at": "2026-12-11T00:32:01.795372+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
-      "final_url": "https://www.afrobarometer.org/articles/nigerians-doubt-electoral-fairness-ahead-of-2027-polls-expect-widespread-abuses-latest-afrobarometer-survey-shows/",
-      "title": "Nigerians doubt electoral fairness ahead of 2027 polls, expect widespread abuses, latest Afrobarometer survey shows – Afrobarometer",
-      "publisher": "Afrobarometer",
-      "published_at": "2026-11-11",
-      "fetched_at": "2026-12-08T19:41:29.733632+00:00",
-      "body_sha256": "940c05aee508931e3739fee295ae147ac41598e18bc04f9b3338db41c0ff443e",
-      "text_sha256": "38719f5651676fcb86d3589ffa454666391180a152402c57c0817b8029e96cf5"
-    },
-    {
-      "id": "s2",
-      "url": "https://www.afrobarometer.org/countries/nigeria/",
-      "final_url": "https://www.afrobarometer.org/countries/nigeria/",
-      "title": "Nigeria – Afrobarometer",
+      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+      "final_url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows",
       "publisher": "Afrobarometer",
       "published_at": "2026-11-27",
-      "fetched_at": "2026-12-08T19:41:30.427021+00:00",
-      "body_sha256": "a4d660418b2e54932da31444abf9811facf9eb6083ad50a0b00b030ba32a95c9",
-      "text_sha256": "de380d15a8f598563ef3142b1c1e94a57b0a3494bf8bf864556bb82bd51aec6d"
+      "fetched_at": "2026-12-11T00:31:43.749528+00:00",
+      "body_sha256": "1a17296efa30554f6b0bcfad24696e7f00048e25eb39cc626c86ec3dfa09c6a8",
+      "text_sha256": "d00d02d9415a033e1b2159a43d4e9d4196332134b510fa128b33e47c0181f312"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
