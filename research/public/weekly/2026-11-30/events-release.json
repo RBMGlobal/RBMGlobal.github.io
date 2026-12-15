@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T08:48:34.067661Z",
+  "mode": "source-refresh",
+  "coverage": {
+    "ucdp": {
+      "min_event_date": "2024-12-01",
+      "max_event_date": "2026-10-31",
+      "events": 2328,
+      "source_versions": "annual 26.1; candidate: 26.0.1, 26.0.2, 26.0.3, 26.0.4, 26.0.5, 26.0.6, 26.0.7, 26.0.8, 26.0.9, 26.0.10"
+    },
+    "gdelt": {
+      "input_from": "2026-10-24",
+      "input_through": "2026-12-14",
+      "input_days": 52,
+      "min_event_date": "2026-10-24",
+      "max_event_date": "2026-12-14",
+      "events": 2590
+    },
+    "reliefweb": {
+      "from": "2026-09-17",
+      "to": "2026-12-15",
+      "fetched_at": "2026-12-15T08:48:57.295175+00:00",
+      "latest_publication": "2026-12-14",
+      "count": 252,
+      "refresh": "checked"
+    },
+    "heat": {
+      "from": "2026-10-24",
+      "to": "2026-12-14"
+    }
+  },
+  "warnings": [],
+  "files": {
+    "index.html": {
+      "sha256": "fedd84c92135ec0c22d20e926702c461ac63467e3fea0a4d109dd8a119911060",
+      "bytes": 1601178
+    },
+    "lastweek.png": {
+      "sha256": "bd21b5c22cfd894ad14a4df93bdacb186d531fab0704d31b05f7ca7d9c863074",
+      "bytes": 3937167
+    },
+    "sentiment-gdelt.json": {
+      "sha256": "1c198abdf10faeb37c5c7b7bca2942b36763e9e7d20285615bff1c1d37ab51ab",
+      "bytes": 14276
+    }
+  }
+}

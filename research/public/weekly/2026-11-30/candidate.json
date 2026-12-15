@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-11-30",
+  "previous_issue_date": "2026-11-23",
+  "publication_date": "2026-12-15",
+  "reviewed_at": "2026-12-15T10:48:03.223616+00:00",
+  "reporting_window": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "overview": [
+    {
+      "kind": "limitation",
+      "text": "This bounded review is not a national incident inventory. The accounts below concern events within the reporting window but have not been independently verified.",
+      "source_ids": [],
+      "evidence": []
+    }
+  ],
+  "developments": [
+    {
+      "title": "Deadly attack in Plateau",
+      "event_window": {
+        "from": "2026-11-25",
+        "to": "2026-11-25"
+      },
+      "event_timing_note": "The reported attack occurred Wednesday night, before the article appeared Thursday.",
+      "paragraphs": [
+        {
+          "kind": "reported",
+          "text": "Premium Times attributed to the Irigwe Development Association an account of an attack in Tafi Gana, Bassa, killing 16 people and injuring four. The report said perpetrators’ identities were not independently established and police comment was unavailable.",
+          "source_ids": [
+            "s2"
+          ],
+          "evidence": [
+            {
+              "source_id": "s2",
+              "quote": "killing 16 people, while four others sustained injuries."
+            },
+            {
+              "source_id": "s2",
+              "quote": "on Wednesday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Curfew imposed after Delta violence",
+      "event_window": {
+        "from": "2026-11-23",
+        "to": "2026-11-23"
+      },
+      "event_timing_note": "The curfew began Monday; its ending date was not specified.",
+      "paragraphs": [
+        {
+          "kind": "reported",
+          "text": "Channels Television reported that Delta authorities imposed an overnight curfew across Ughelli North following fatal violence at Uduere. The government announced an investigation; responsibility for the violence remained unresolved in the supplied account.",
+          "source_ids": [
+            "s3"
+          ],
+          "evidence": [
+            {
+              "source_id": "s3",
+              "quote": "an immediate curfew"
+            },
+            {
+              "source_id": "s3",
+              "quote": "starting from November 23, 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone": "North East",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "No sufficient supplied evidence supports a current zone assessment.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "North Central",
+      "paragraphs": [
+        {
+          "kind": "limitation",
+          "text": "The locality covered above cannot establish conditions across this zone.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "North West",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "Supplied evidence is insufficient for an in-window security assessment.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South East",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "No adequate evidence supports an assessment of current conditions.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South West",
+      "paragraphs": [
+        {
+          "kind": "coverage_gap",
+          "text": "Current security and humanitarian conditions cannot be assessed here.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "zone": "South South",
+      "paragraphs": [
+        {
+          "kind": "limitation",
+          "text": "Coverage above does not establish conditions elsewhere in the zone.",
+          "source_ids": [],
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "humanitarian_context": [
+    {
+      "kind": "analysis",
+      "text": "The curfew may constrain overnight civilian movement; its effects on humanitarian access are not established.",
+      "source_ids": [
+        "s3"
+      ],
+      "evidence": [
+        {
+          "source_id": "s3",
+          "quote": "an immediate curfew"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "kind": "limitation",
+      "text": "Evidence gaps do not demonstrate an absence of incidents. No national total, displacement estimate or broader trend is inferred.",
+      "source_ids": [],
+      "evidence": []
+    }
+  ]
+}

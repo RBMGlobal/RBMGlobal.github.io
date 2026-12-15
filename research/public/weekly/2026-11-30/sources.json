@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "s2",
+      "url": "https://www.premiumtimesng.com/news/top-news/928234-16-die-in-plateau-attacks-mutfwang-orders-security-measures.html",
+      "final_url": "https://www.premiumtimesng.com/news/top-news/928234-16-die-in-plateau-attacks-mutfwang-orders-security-measures.html",
+      "title": "16 die in Plateau attacks; Mutfwang orders security measures",
+      "publisher": "Premium Times",
+      "published_at": "2026-11-26",
+      "fetched_at": "2026-12-15T10:48:01.296937+00:00",
+      "http_status": 200,
+      "body_sha256": "7bdad90b31395248bc1689c40aebec4fa746c8cdde462e5fc7958ca4dc0425d9",
+      "text_sha256": "e16957f3b2ab7f3e1cf17add033038f92043b1beb8732908d0a35eeb6a05dffe",
+      "extract_path": "s2.txt"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.channelstv.com/2026/11/23/govt-condemns-delta-killings-says-no-one-will-be-shielded-from-justice/",
+      "final_url": "https://www.channelstv.com/2026/11/23/govt-condemns-delta-killings-says-no-one-will-be-shielded-from-justice/",
+      "title": "Govt Condemns Delta Killings, Imposes 12-Hour Curfew In Ughelli LGA • Channels Television",
+      "publisher": "Channels Television",
+      "published_at": "2026-11-23",
+      "fetched_at": "2026-12-15T10:48:02.226127+00:00",
+      "http_status": 200,
+      "body_sha256": "1208ab5d5b36c4939b9245862bb0458ef06b3072aa79c4d1a0b75d1d1fa4cc4e",
+      "text_sha256": "93db728457ad4559adfb9e671b0f85a064c30cd861da25ae8364478004bce58e",
+      "extract_path": "s3.txt"
+    }
+  ]
+}
