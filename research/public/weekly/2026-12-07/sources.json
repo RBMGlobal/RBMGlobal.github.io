@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.premiumtimesng.com/news/top-news/929534-newly-recruited-forest-guard-among-victims-as-gunmen-kill-six-abduct-two-in-plateau.html",
+      "final_url": "https://www.premiumtimesng.com/news/top-news/929534-newly-recruited-forest-guard-among-victims-as-gunmen-kill-six-abduct-two-in-plateau.html",
+      "title": "Newly recruited forest guard among victims as gunmen kill six, abduct two in Plateau",
+      "publisher": "Premium Times",
+      "published_at": "2026-12-02",
+      "fetched_at": "2026-12-21T21:40:13.038584+00:00",
+      "http_status": 200,
+      "body_sha256": "34f3fc531b8341344dbadec6dd91e7c84fdb9162bea38711c8073e067035d6f4",
+      "text_sha256": "88fadd65b7c1b0c32f5ea1260fa74b6a53db60132875f6a5b4b3d5f5d71f3766",
+      "extract_path": "s1.txt"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.premiumtimesng.com/news/more-news/930156-police-rescue-kidnap-victim-in-ebonyi-2.html",
+      "final_url": "https://www.premiumtimesng.com/news/more-news/930156-police-rescue-kidnap-victim-in-ebonyi-2.html",
+      "title": "Police rescue kidnap victim in Ebonyi",
+      "publisher": "Premium Times",
+      "published_at": "2026-12-04",
+      "fetched_at": "2026-12-21T21:40:14.263659+00:00",
+      "http_status": 200,
+      "body_sha256": "228f71f560463cc8ee0033fe217ee388fb283e179be84bd85edec7845e7482dc",
+      "text_sha256": "c68fc5daa6adaa76da8beadebd71b79ba52a1d5c08388ef196ba9c4f9e691760",
+      "extract_path": "s3.txt"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.channelstv.com/2026/12/03/suspected-eid-kills-nine-passengers-in-borno-as-terrorists-set-three-trucks-ablaze/",
+      "final_url": "https://www.channelstv.com/2026/12/03/suspected-eid-kills-nine-passengers-in-borno-as-terrorists-set-three-trucks-ablaze/",
+      "title": "Suspected IED Kills Nine Passengers In Borno As Terrorists Set Three Trucks Ablaze",
+      "publisher": "Channels Television",
+      "published_at": "2026-12-03",
+      "fetched_at": "2026-12-21T21:40:16.667360+00:00",
+      "http_status": 200,
+      "body_sha256": "3f564bb4a74280c6dabb211b5c8957a9e8c27fcd05ec12c54cca5db9aed1ff16",
+      "text_sha256": "1b202d31cc0dd7a9481793264439979be8cfcacbe651d3d28d2e1304b32b4c9c",
+      "extract_path": "s6.txt"
+    }
+  ]
+}

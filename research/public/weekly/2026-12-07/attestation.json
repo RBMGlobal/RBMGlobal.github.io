@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "approved": true,
+  "candidate_sha256": "f43bd8c7213875216a3a0997b8d68122b4b26d92698aa5c46aad5d256ed5cebd",
+  "evidence_manifest_sha256": "fa719856deaa92ab4c0912fd3c451c90410489f3894d4989896d5af243b2e995",
+  "reviewed_at": "2026-12-21T21:41:03.994714+00:00",
+  "model": "gpt-6.1-sol",
+  "response_id": "resp_0afe5f7387af482b016b299ceab39087d1ae96d8a96c655373",
+  "issues": []
+}

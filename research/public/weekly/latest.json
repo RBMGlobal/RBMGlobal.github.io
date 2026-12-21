@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "issue_date": "2026-11-30",
+  "issue_date": "2026-12-07",
   "files": {
-    "sources.json": {
-      "bytes": 1558,
-      "sha256": "20ec98f37fbfcbe9750b4b1b8a3dea4e0d389bcbdd091c00767063b3a25205bc"
-    },
-    "lastweek.png": {
-      "bytes": 3937167,
-      "sha256": "bd21b5c22cfd894ad14a4df93bdacb186d531fab0704d31b05f7ca7d9c863074"
-    },
-    "events-release.json": {
-      "bytes": 1333,
-      "sha256": "47905cbe74fed30b8dae6f5dd268a8112ea45b20ce3793f5b4a4c8e7852ee434"
-    },
-    "candidate.json": {
-      "bytes": 4692,
-      "sha256": "a1fbe94357dc8a9a6951dd6398c336600c4f99a3c486cfc56f33105baa86a322"
-    },
     "attestation.json": {
       "bytes": 405,
-      "sha256": "f1d605fff0446cf3fd98ff72f452773f4e87b130e60f49481e6579b3769e2d46"
+      "sha256": "0a3e0d8da59dc7cec92af1ba2fdec66e2948c312ea348b6f9908f06f9cb0cca0"
+    },
+    "events-release.json": {
+      "bytes": 1342,
+      "sha256": "d2f041fa18dd1b786db125557e3bfef05ffdfec792f1a864a2af3ad930265a23"
+    },
+    "sources.json": {
+      "bytes": 2329,
+      "sha256": "fa719856deaa92ab4c0912fd3c451c90410489f3894d4989896d5af243b2e995"
+    },
+    "lastweek.png": {
+      "bytes": 4062699,
+      "sha256": "bc239a0599790229e95c3e8fa11122d6caeb651ebe638266a16e877cc829217e"
+    },
+    "candidate.json": {
+      "bytes": 4502,
+      "sha256": "f43bd8c7213875216a3a0997b8d68122b4b26d92698aa5c46aad5d256ed5cebd"
     }
   }
 }
