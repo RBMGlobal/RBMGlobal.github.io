@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-18T14:14:24.046815+00:00",
-  "review_date": "2026-12-18",
+  "reviewed_at": "2026-12-22T15:14:27.662651+00:00",
+  "review_date": "2026-12-22",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. Supplied evidence supports one new Nigeria-facing Afrobarometer publication dated 2026-12-17 that summarizes survey findings and refers to a July-August 2026 survey, but the extracted text provided here does not include enough methodology detail to create a compliant new poll record. In particular, the excerpt does not supply exact fieldwork days, sample design, weighting, or other source passages required for a fully sourced metadata entry within the constraints of this review. No state classification is authorised, and no separate public-security event source is eligible in the supplied set.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. This review is limited to the supplied eligible source set published after 2026-11-07. The available Afrobarometer item is a summary article with substantive findings, but the provided text does not include the original survey methodology details needed for a new poll record, including fieldwork dates, sample design, weighting, or geographic scope statements beyond general Nigeria references. On that basis, no new eligible poll or security-context item can be accepted from the supplied evidence alone. Existing verified Nigeria evidence remains unchanged.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,24 +14,24 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "3691794f3d2b0e838e074b5bdb346fb35c9c9d70e1351f8da9502ef87f7a0bd7",
-  "evidence_manifest_sha256": "235954961133d21e9108cbfe92b1b51e7a99695cc306dd6391067ad4101a4fc1",
+  "candidate_sha256": "cea6bcf757ccf15c0895e1da45f239f0d6f909eff83006074e27b810468b5a7a",
+  "evidence_manifest_sha256": "023ab12edf7c0cd401afd4ba7a785aef75f30d98c72a0bbca15f284a8b88dd08",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-18T14:14:24.046815+00:00",
+    "reviewed_at": "2026-12-22T15:14:27.662651+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.afrobarometer.org/publication/ad1256-nigerias-democracy-faces-crisis-of-confidence-as-opposition-to-military-rule-wanes/",
-      "final_url": "https://www.afrobarometer.org/publication/ad1256-nigerias-democracy-faces-crisis-of-confidence-as-opposition-to-military-rule-wanes/",
-      "title": "AD1256: Nigeria’s democracy faces crisis of confidence as opposition to military rule wanes – Afrobarometer",
+      "url": "https://www.afrobarometer.org/articles/nigerias-democratic-confidence-under-pressure-ahead-of-2027-elections-afrobarometer-survey-shows/",
+      "final_url": "https://www.afrobarometer.org/articles/nigerias-democratic-confidence-under-pressure-ahead-of-2027-elections-afrobarometer-survey-shows/",
+      "title": "Nigeria’s democratic confidence under pressure ahead of 2027 elections, Afrobarometer survey shows – Afrobarometer",
       "publisher": "Afrobarometer",
-      "published_at": "2026-12-17",
-      "fetched_at": "2026-12-18T14:13:56.722375+00:00",
-      "body_sha256": "6a1ced771930e751148e766620b35fd5eaf972e53cb0b997533be2a5caacf352",
-      "text_sha256": "454ddb131d0a561dc8212edbaa3cfa57f11213055664be632a91a59ef28dde48"
+      "published_at": "2026-12-21",
+      "fetched_at": "2026-12-22T15:14:08.422895+00:00",
+      "body_sha256": "08df6bb8608e7ad6b5916c1833617fe7f77798502c270225050f0fc76995b5f1",
+      "text_sha256": "6e858cab28c34a7242694a0bacde78a63c3b137f845db6f66469987df34c8aa3"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
