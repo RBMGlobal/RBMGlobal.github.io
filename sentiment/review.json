@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-23T15:05:18.218715+00:00",
-  "review_date": "2026-12-23",
+  "reviewed_at": "2026-12-30T15:27:28.275961+00:00",
+  "review_date": "2026-12-30",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. The supplied eligible source set supports only a late-2026 news report on INEC voter-register cleanup and totals. It does not provide original public-opinion polling, survey methodology, fieldwork dates, sample design, geographic coverage for a poll, or a security incident source that can be accepted as new evidence under the stated rules. As a result, no new poll or security-context record is added, and no state-level rating is proposed. The material can be used only as limited electoral-administration context, not as survey evidence or as a basis for quantitative sentiment classification.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. Bounded review of the supplied eligible source set for Nigeria public opinion or public-security material first published since 2026-11-15. The Afrobarometer item provided key findings and a publication date, but the supplied extract does not include enough original methodology to support a new poll record: exact fieldwork dates are not disclosed in the evidence shown, and the sample design, weighting, and geographic scope cannot be fully cited from the excerpt alone. No eligible new security-context item is supported by the supplied source set. Existing verified evidence was not re-added, and no state classification was attempted.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,24 +14,24 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "b30f5718182de575410594bd1dd47c793accc10f18c097f0e1188ef83ae257da",
-  "evidence_manifest_sha256": "57c3089340cd5aa1966b3f9db0f1af7dd4b180d1ee70420f6b67cec551bef35f",
+  "candidate_sha256": "acc8c39e4a3076abeb774f8b217aa94008ccdace5f1501fb12f02b1cc612dc0d",
+  "evidence_manifest_sha256": "e22ca00e58d687af17d1933d21a4671e1cd08f98b94e54ce77f03bde73690653",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-23T15:05:18.218715+00:00",
+    "reviewed_at": "2026-12-30T15:27:28.275961+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.premiumtimesng.com/news/top-news/932621-inec-removes-4m-invalid-voters-total-now-100m-voters.html",
-      "final_url": "https://www.premiumtimesng.com/news/top-news/932621-inec-removes-4m-invalid-voters-total-now-100m-voters.html",
-      "title": "INEC removes 4m invalid voters, total now 100m voters | Premium Times Nigeria",
-      "publisher": "Premium Times",
-      "published_at": "2026-12-15",
-      "fetched_at": "2026-12-23T15:05:01.008252+00:00",
-      "body_sha256": "af3f029ef9a24d134a29cbfc422316e419d92854da19c19d7b1718761974fb53",
-      "text_sha256": "fffbe6de205346139f609036146a45bb83252a2a78d33de8bff9375077c9b1a5"
+      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+      "final_url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows – Afrobarometer",
+      "publisher": "Afrobarometer",
+      "published_at": "2026-11-27",
+      "fetched_at": "2026-12-30T15:27:12.517445+00:00",
+      "body_sha256": "bf7eea33f1db34fda7b68cdf564736364a6fc12c370b5fc0231a6bd1ed3047ca",
+      "text_sha256": "d00d02d9415a033e1b2159a43d4e9d4196332134b510fa128b33e47c0181f312"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
