@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-30T15:27:28.275961+00:00",
-  "review_date": "2026-12-30",
+  "reviewed_at": "2027-01-01T15:58:37.833796+00:00",
+  "review_date": "2027-01-01",
   "status": "no_material_change",
   "data_changed": false,
-  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. Bounded review of the supplied eligible source set for Nigeria public opinion or public-security material first published since 2026-11-15. The Afrobarometer item provided key findings and a publication date, but the supplied extract does not include enough original methodology to support a new poll record: exact fieldwork dates are not disclosed in the evidence shown, and the sample design, weighting, and geographic scope cannot be fully cited from the excerpt alone. No eligible new security-context item is supported by the supplied source set. Existing verified evidence was not re-added, and no state classification was attempted.",
+  "scope": "Review of the supplied, collected primary evidence; not an exhaustive survey of all publications. Bounded review of the supplied evidence set for Nigeria since 2026-11-17. The provided eligible-new-source list is empty, so no source in the fetch set can be accepted as new public-opinion polling or new public-security context for this update. An older Afrobarometer announcement is available only as background on survey rollout and cannot be treated as a new Nigeria result, methodology record, or security event for this review. The evidence therefore supports a no-change output with no new poll records, no new security-context entries, and no state-level classifications.",
   "summary": "No material change accepted from the supplied evidence. Published assessments and data dates are unchanged.",
   "assessment_updated": "2026-09-27",
   "evidence_added": [],
@@ -14,24 +14,24 @@
   "security_context": [],
   "baseline_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
   "data_sha256": "b3ae73492f76f8db0b921e880cee10ea6fea567284d09957e11d37211024052d",
-  "candidate_sha256": "acc8c39e4a3076abeb774f8b217aa94008ccdace5f1501fb12f02b1cc612dc0d",
-  "evidence_manifest_sha256": "e22ca00e58d687af17d1933d21a4671e1cd08f98b94e54ce77f03bde73690653",
+  "candidate_sha256": "568a3fa3a398ed7ad161270ce88cfceb9ecff96ce0a5111f485bffaa1f4cea01",
+  "evidence_manifest_sha256": "00e7f44b49302ca138f9ac324e73d55fc68e2de59f6a96d93dcf7fec115da3f2",
   "verification": {
     "method": "Independent AI review plus deterministic provenance and schema checks",
-    "reviewed_at": "2026-12-30T15:27:28.275961+00:00",
+    "reviewed_at": "2027-01-01T15:58:37.833796+00:00",
     "model": "gpt-6.1-sol"
   },
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "final_url": "https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
-      "title": "Run-up to Nigeria’s elections marked by political detachment, distrust of electoral commission, Afrobarometer survey shows – Afrobarometer",
+      "url": "https://www.afrobarometer.org/articles/afrobarometer-begins-round-11-surveys-aims-to-cover-40-african-countries/",
+      "final_url": "https://www.afrobarometer.org/articles/afrobarometer-begins-round-11-surveys-aims-to-cover-40-african-countries/",
+      "title": "Afrobarometer begins Round 11 surveys, aims to cover 40 African countries – Afrobarometer",
       "publisher": "Afrobarometer",
-      "published_at": "2026-11-27",
-      "fetched_at": "2026-12-30T15:27:12.517445+00:00",
-      "body_sha256": "bf7eea33f1db34fda7b68cdf564736364a6fc12c370b5fc0231a6bd1ed3047ca",
-      "text_sha256": "d00d02d9415a033e1b2159a43d4e9d4196332134b510fa128b33e47c0181f312"
+      "published_at": "2026-07-07",
+      "fetched_at": "2027-01-01T15:58:23.567049+00:00",
+      "body_sha256": "ec19e2bc5a86f4dc00b7033c44669b2316062310b840b1d57b27e8d8859a2b51",
+      "text_sha256": "0881de2aa27dd495347f5c144ce71ae20a8a4f981e40d42fc58f95cb654e06b3"
     }
   ],
   "caveat": "Exact citations and hashes establish retrieval and traceability. Independent review assesses interpretation; neither guarantees survey quality. Historical sources and X themes are not revalidated by this check."
